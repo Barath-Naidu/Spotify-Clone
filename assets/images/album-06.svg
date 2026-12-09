@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)"/>
+  
+        <circle cx="150" cy="150" r="105" fill="#09090B" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+        <circle cx="150" cy="150" r="78" fill="none" stroke="#D97706" stroke-opacity="0.35" stroke-width="1.5"/>
+        <circle cx="150" cy="150" r="54" fill="none" stroke="#78350F" stroke-opacity="0.35" stroke-width="1.5"/>
+        <circle cx="150" cy="150" r="32" fill="url(#g)"/>
+        <circle cx="150" cy="150" r="8" fill="#1C1917"/>
+        
+  <rect x="0" y="0" width="300" height="300" fill="url(#g)" opacity="0.08"/>
+  <text x="24" y="50" fill="#ffffff" fill-opacity="0.92" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" letter-spacing="2">ESPRESSO</text>
+  <text x="24" y="78" fill="#ffffff" fill-opacity="0.68" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="18" letter-spacing="3">VINYL</text>
+</svg>

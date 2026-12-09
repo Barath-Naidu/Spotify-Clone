@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)"/>
+  
+        <path d="M0 75 H300 M0 150 H300 M0 225 H300 M75 0 V300 M150 0 V300 M225 0 V300" stroke="#22C55E" stroke-opacity="0.2" stroke-width="1.5"/>
+        <polygon points="150,42 250,220 50,220" fill="none" stroke="url(#g)" stroke-width="6" stroke-linejoin="round"/>
+        
+  <rect x="0" y="0" width="300" height="300" fill="url(#g)" opacity="0.08"/>
+  <text x="24" y="50" fill="#ffffff" fill-opacity="0.92" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" letter-spacing="2">CIRCUIT</text>
+  <text x="24" y="78" fill="#ffffff" fill-opacity="0.68" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="18" letter-spacing="3">BREAKER</text>
+</svg>

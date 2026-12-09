@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)"/>
+  
+        <path d="M0 190 Q75 130 150 185 T300 175 L300 300 L0 300 Z" fill="#34D399" opacity="0.4"/>
+        <path d="M0 225 Q90 175 180 220 T300 205 L300 300 L0 300 Z" fill="#10B981" opacity="0.5"/>
+        <circle cx="220" cy="80" r="42" fill="#34D399" opacity="0.55"/>
+        
+  <rect x="0" y="0" width="300" height="300" fill="url(#g)" opacity="0.08"/>
+  <text x="24" y="50" fill="#ffffff" fill-opacity="0.92" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" letter-spacing="2">CEDAR</text>
+  <text x="24" y="78" fill="#ffffff" fill-opacity="0.68" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="18" letter-spacing="3">STRINGS</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)"/>
+  
+        <circle cx="230" cy="90" r="110" fill="#EC4899" opacity="0.35"/>
+        <circle cx="90" cy="220" r="130" fill="#8B5CF6" opacity="0.3"/>
+        <circle cx="150" cy="150" r="68" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+        
+  <rect x="0" y="0" width="300" height="300" fill="url(#g)" opacity="0.08"/>
+  <text x="24" y="50" fill="#ffffff" fill-opacity="0.92" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" letter-spacing="2">NEON</text>
+  <text x="24" y="78" fill="#ffffff" fill-opacity="0.68" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="18" letter-spacing="3">HORIZON</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1DB954"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)"/>
+  <rect x="28" y="180" width="18" height="80" rx="9" fill="#1DB954" opacity="0.6"/><rect x="60" y="143" width="18" height="117" rx="9" fill="#4ADE80" opacity="0.6"/><rect x="92" y="106" width="18" height="154" rx="9" fill="#1DB954" opacity="0.6"/><rect x="124" y="164" width="18" height="96" rx="9" fill="#4ADE80" opacity="0.6"/><rect x="156" y="127" width="18" height="133" rx="9" fill="#1DB954" opacity="0.6"/><rect x="188" y="90" width="18" height="170" rx="9" fill="#4ADE80" opacity="0.6"/><rect x="220" y="148" width="18" height="112" rx="9" fill="#1DB954" opacity="0.6"/><rect x="252" y="111" width="18" height="149" rx="9" fill="#4ADE80" opacity="0.6"/>
+  <rect x="0" y="0" width="300" height="300" fill="url(#g)" opacity="0.08"/>
+  <text x="24" y="50" fill="#ffffff" fill-opacity="0.92" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" letter-spacing="2">DAILY</text>
+  <text x="24" y="78" fill="#ffffff" fill-opacity="0.68" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="18" letter-spacing="3">PULSE</text>
+</svg>
